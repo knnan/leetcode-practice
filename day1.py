@@ -61,7 +61,7 @@ class Solution:
 		
 	@staticmethod
 	def print_min_sum_of_subarrays(arr):
-		n = len(arr):
+		n = len(arr)
 		min_sum = float("inf")
 		min_sub_arr = []
 
@@ -72,8 +72,9 @@ class Solution:
 				if cur_sum < min_sum:
 					min_sum = cur_sum
 					min_sub_arr = arr[i:j+1]
-		return {"min_sum":min_sum,"min_sub_arr":min_sum_arr}
-		
+		print(f"min_sub_arr:{min_sub_arr}, min_sum: {min_sum}")
+		return {"min_sum":min_sum,"min_sub_arr":min_sub_arr}
+
 
 
 
@@ -88,6 +89,6 @@ test = Solution()
 # test.print_all_prefix([1,2,3])
 # test.print_all_prefix_sum([1,2,3])
 # test.print_all_subarrays_of_lenght_k([1,2,3],k=2)
-test.print_sum_of_subarrasy_lenth_k([1,2,3],k=2)
-Print min of all subarrays
+# test.print_sum_of_subarrasy_lenth_k([1,2,3],k=2)
+test.print_min_sum_of_subarrays([1,2,3])
 
